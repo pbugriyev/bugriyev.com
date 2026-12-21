@@ -40,8 +40,8 @@
         <li><a href="about.html">About</a></li>
         <li><a href="book.html">The Book</a></li>
         <li><a href="studies.html">Scriptures Opened</a></li>
+        <li><a href="index.html#word-and-heart">Word &amp; Heart</a></li>
         <li class="nav-cta"><a href="speaking.html">Speaking</a></li>
-        <li><a href="index.html#word-and-heart">Newsletter</a></li>
         <li><a href="contact.html" aria-current="page">Contact</a></li>
       </ul>
     </nav>
@@ -75,6 +75,7 @@
           <option>A question about the book</option>
           <option>Church or small-group use</option>
           <option>Bulk copies</option>
+          <option value="Supporting the ministry ($9.99/month)">Supporting the ministry ($9.99/month)</option>
           <option>Something else</option>
         </select>
       </div>
@@ -85,7 +86,7 @@
     <aside class="side-note">
       <h2>Speaking</h2>
       <p>Inviting Pavel to speak? Use the <a href="speaking.html">Request to Speak</a> form to check his availability.</p>
-      <h2 style="margin-top:32px">Newsletter</h2>
+      <h2 style="margin-top:32px">Word &amp; Heart</h2>
       <p>Subscribe to <a href="https://wordandheart.substack.com">Word &amp; Heart</a> for one Greek or Hebrew word a week.</p>
     </aside>
   </div>
@@ -103,9 +104,8 @@
         <li><a href="about.html">About</a></li>
         <li><a href="book.html">The Book</a></li>
         <li><a href="studies.html">Scriptures Opened</a></li>
-        <li><a href="studies.html#word-studies">Word Studies</a></li>
+        <li><a href="index.html#word-and-heart">Word &amp; Heart</a></li>
         <li><a href="speaking.html">Speaking</a></li>
-        <li><a href="https://wordandheart.substack.com">Word &amp; Heart</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
@@ -120,6 +120,11 @@
 <script>
   // Send visitors back to this site's thank-you page whichever address they used (github.io or bugriyev.com).
   document.getElementById('form-next').value = new URL('thanks.html', location.href).href;
+  // Links such as contact.html?topic=support preselect the ministry support topic.
+  if (new URLSearchParams(location.search).get('topic') === 'support') {
+    var t = document.getElementById('topic');
+    for (var i = 0; i < t.options.length; i++) if (t.options[i].value.indexOf('Supporting the ministry') === 0) t.selectedIndex = i;
+  }
 </script>
 </body>
 </html>
