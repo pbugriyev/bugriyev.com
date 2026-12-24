@@ -161,13 +161,7 @@ section.block{padding:96px 0}
 .note{border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:16px;margin:48px 0 0}
 
 /* About */
-.about-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:72px;align-items:start}
-.about-grid>div>p{max-width:66ch}
-.facts{border-top:2px solid var(--ink);padding-top:20px}
-.facts h2{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--label);font-weight:600}
-.facts ul{list-style:none;padding:0;margin:0}
-.facts li{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
-.facts a{color:var(--ink)}
+.about-bio p{max-width:66ch}
 
 /* Forms */
 form.contact{display:grid;gap:24px;max-width:720px}
@@ -231,7 +225,6 @@ textarea{min-height:160px;resize:vertical}
   .book-grid{grid-template-columns:1fr;gap:40px}
   .book-grid>div:first-child{max-width:230px}
   .book-grid h1{font-size:38px}
-  .about-grid{grid-template-columns:1fr;gap:48px}
   .wh-grid{grid-template-columns:1fr;gap:24px}
   .study-list a{grid-template-columns:1fr;gap:4px;padding:20px 0}
   .study-go{display:none}
